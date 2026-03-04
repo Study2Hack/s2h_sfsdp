@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<!--
+  =========================================================
+  Study2Hack (S2H) — Web Development Academy
+  =========================================================
+  Course   : HTML5 Foundations
+  Module   : Images and Links
+  Lesson   : Media and Navigation Basics
+  Level    : Beginner
+
+  Purpose:
+    Teach students how to display images and create
+    clickable links using HTML.
+
+  Key Concepts:
+    - <img>
+    - src attribute
+    - alt attribute (accessibility)
+    - <a>
+    - href attribute
+
+  Instructor Notes:
+    - Emphasize that <img> is self-closing.
+    - Explain why alt text is important.
+    - Show students that links require href to work.
+  =========================================================
+-->
+
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study2Hack | Images and Links</title>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>HTML Images and Links</h1>
+    <h2>Adding Media and Navigation</h2>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- IMAGE SECTION -->
+    <section>
+      <h3>Displaying an Image</h3>
+
+      <!--
+        <img>
+        -----
+        Displays an image on the page.
+        src = image location
+        alt = description for accessibility
+      -->
+      <img
+        src="https://yourimage.com/300x200"
+        alt="Placeholder example image"
+      >
+
+      <p>
+        Images help add visual meaning to a webpage.
+        Always include alt text so screen readers
+        can describe the image.
+      </p>
+    </section>
+
+    <!-- LINK SECTION -->
+    <section>
+      <h3>Creating a Link</h3>
+
+      <!--
+        <a>
+        ---
+        Anchor element creates clickable links.
+        href defines where the link goes.
+      -->
+      <p>
+        Visit
+        <a href="https://developer.mozilla.org">
+          MDN Web Docs
+        </a>
+        to learn more about HTML.
+      </p>
+
+      <!--
+        Teaching Prompt:
+        Ask students what happens if href is removed.
+      -->
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© Study2Hack — HTML5 Foundations</p>
+  </footer>
+
+</body>
+</html>

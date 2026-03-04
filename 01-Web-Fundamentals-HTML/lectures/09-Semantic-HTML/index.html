@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<!--
+  =========================================================
+  Study2Hack (S2H) — Web Development Academy
+  =========================================================
+  Course   : HTML5 Foundations
+  Module   : Semantic HTML
+  Lesson   : Meaningful Page Structure
+  Level    : Beginner / Intermediate
+
+  Purpose:
+    Introduce semantic HTML elements that describe
+    the role and meaning of content.
+
+  Key Concepts:
+    - <nav>
+    - <article>
+    - <aside>
+    - <header>
+    - <main>
+    - <section>
+    - <footer>
+
+  Instructor Notes:
+    - Semantic elements describe PURPOSE, not style.
+    - Compare semantic tags vs <div>.
+    - Emphasize accessibility benefits.
+  =========================================================
+-->
+
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Study2Hack | Semantic HTML</title>
+</head>
+
+<body>
+
+  <!-- PAGE HEADER -->
+  <header>
+    <h1>Semantic HTML Layout</h1>
+    <h2>Understanding Meaningful Structure</h2>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <!--
+      <nav>
+      -----
+      Represents navigation links.
+      Helps screen readers identify menus.
+    -->
+    <p>Navigation Area</p>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!--
+      Only ONE <main> should exist per page.
+      Contains primary content.
+    -->
+
+    <!-- ARTICLE -->
+    <article>
+      <!--
+        <article>
+        ---------
+        Independent, self-contained content.
+        Example: blog post, news article.
+      -->
+      <h3>Main Article</h3>
+
+      <section>
+        <!--
+          <section>
+          ---------
+          Groups related content inside article.
+        -->
+        <p>
+          Semantic HTML improves accessibility and
+          makes webpages easier to understand.
+        </p>
+      </section>
+    </article>
+
+    <!-- ASIDE -->
+    <aside>
+      <!--
+        <aside>
+        -------
+        Secondary content such as tips, ads,
+        or related information.
+      -->
+      <p>Related Information or Sidebar</p>
+    </aside>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <!--
+      Footer usually contains copyright,
+      contact info, or closing details.
+    -->
+    <p>© Study2Hack — HTML5 Foundations</p>
+  </footer>
+
+</body>
+</html>
